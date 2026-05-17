@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>task in js </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <button onclick="showPage('todo')">To-Do List</button>
+        <button onclick="showPage('colors')">Color Palette</button>
+        <button onclick="showPage('table')">Table & Modal</button>
+    </nav>
+
+    <main>
+        <section id="todo" class="page active">
+            <h2>قائمة المهام (To-Do List)</h2>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="أدخل مهمة جديدة...">
+                <button id="addTaskBtn">إضافة</button>
+            </div>
+            <div id="taskList" class="task-container"></div>
+        </section>
+
+        <section id="colors" class="page">
+            <h2>مولد الألوان (Color Palette)</h2>
+            <button id="genColorBtn">توليد ألوان جديدة</button>
+            <div id="palette" class="palette-grid"></div>
+        </section>
+
+        <section id="table" class="page">
+            <h2>مولد الجداول (Table Generator)</h2>
+            <button id="openModal">إضافة بيانات جديدة (Modal)</button>
+            <div id="tableContainer"></div>
+        </section>
+    </main>
+
+    <div id="overlay" class="overlay"></div>
+    <div id="modal" class="modal">
+        <h3>إضافة بيانات جديدة</h3>
+        <div class="input-group" style="flex-direction: column;">
+            <input type="text" id="nameInput" placeholder="الاسم">
+            <input type="number" id="ageInput" placeholder="العمر">
+            <input type="text" id="jobInput" placeholder="الوظيفة">
+            <button id="addTableDataBtn">إضافة للجدول</button>
+        </div>
+        <button id="closeModal" style="margin-top: 10px;">إغلاق</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
